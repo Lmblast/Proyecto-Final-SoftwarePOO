@@ -1,0 +1,13 @@
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\bin\Debug\Gestion_Electronica 1.2.exe.config
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\bin\Debug\Gestion_Electronica 1.2.exe
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\bin\Debug\Gestion_Electronica 1.2.pdb
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.csproj.AssemblyReference.cache
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica_1._1.Form1.resources
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica_1._1.Form2.resources
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica_1._1.Properties.Resources.resources
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.csproj.GenerateResource.cache
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.csproj.CoreCompileInputs.cache
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.exe
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.pdb
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica 1.2.exe.config
+C:\Users\varga\source\repos\Gestion_Electronica 1.2\obj\Debug\Gestion_Electronica_1._1.FormInicio.resources
